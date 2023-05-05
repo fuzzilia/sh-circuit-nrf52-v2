@@ -1,0 +1,5 @@
+(sym_lib_table
+  (lib (name "AE-L3GD20H")(type "Legacy")(uri "${KIPRJMOD}/../../lib/AE-L3GD20H/AE-L3GD20H.lib")(options "")(descr ""))
+  (lib (name "Molex_505110-x")(type "Legacy")(uri "${KIPRJMOD}/../../lib/Molex_505110-x/505110-x.lib")(options "")(descr ""))
+  (lib (name "Seeed_Studio_XIAO_nRF52840")(type "KiCad")(uri "${KIPRJMOD}/../../lib/Seeed_Studio_XIAO_nRF52840/Seeed_Studio_XIAO_nRF52840.kicad_sym")(options "")(descr ""))
+)
