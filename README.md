@@ -11,7 +11,7 @@
 - 本家からのインストール
 https://kicad-pcb.org/
 
-上記ページより最新版(2022/12/04 現在ではバージョン6系)をダウンロードし、インストールをします。
+上記ページよりバージョン5系をダウンロードし、インストールをします。
 
 - winget でのインストール
 https://winget.run/pkg/KiCad/KiCad
@@ -37,7 +37,11 @@ https://www.snapeda.com/parts/RP2040/Raspberry%20Pi/view-part/
 
 ```
 lib
-├ 
+├ RP2040
+│ ├ RP2040.pretty
+│ │ └ QFN40P700X700X90-57N.kicad_mod
+│ ├ RP2040.lib
+│ └ RP2040.step
 └
 ```
 

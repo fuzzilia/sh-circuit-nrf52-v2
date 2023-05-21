@@ -1,7 +1,4 @@
 (fp_lib_table
-  (lib (name "SKRGAQD010")(type "KiCad")(uri "${KIPRJMOD}/../../lib/SKRGAQD010/SKRGAQD010.pretty")(options "")(descr ""))
-  (lib (name "AE-L3GD20H")(type "KiCad")(uri "${KIPRJMOD}/../../lib/AE-L3GD20H/AE-L3GD20H.pretty")(options "")(descr ""))
-  (lib (name "MOLEX_505110-x")(type "KiCad")(uri "${KIPRJMOD}/../../lib/Molex_505110-x/MOLEX_505110-x.pretty")(options "")(descr ""))
-  (lib (name "Switch")(type "KiCad")(uri "${KIPRJMOD}/../../lib/Switch/Switch.pretty")(options "")(descr ""))
-  (lib (name "Seeed_Studio_XIAO_nRF52840")(type "KiCad")(uri "${KIPRJMOD}/../../lib/Seeed_Studio_XIAO_nRF52840/Seeed_Studio_XIAO_nRF52840.pretty")(options "")(descr ""))
+  (lib (name RP2040)(type KiCad)(uri ${KIPRJMOD}/../../lib/RP2040/RP2040.pretty)(options "")(descr ""))
+  (lib (name MOLEX_505110-x)(type KiCad)(uri ${KIPRJMOD}/../../lib/Molex_505110-x/MOLEX_505110-x.pretty)(options "")(descr ""))
 )

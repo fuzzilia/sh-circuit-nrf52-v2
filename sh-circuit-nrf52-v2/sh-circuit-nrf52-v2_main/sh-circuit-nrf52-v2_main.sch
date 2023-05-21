@@ -1,0 +1,119 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Seeed_Studio_XIAO_nRF52840:Seeed_Studio_XIAO_nRF52840 U?
+U 1 1 64682F38
+P 4150 2900
+F 0 "U?" H 4150 3815 50  0000 C CNN
+F 1 "Seeed_Studio_XIAO_nRF52840" H 4150 3724 50  0000 C CNN
+F 2 "Seeed_Studio_XIAO_nRF52840:Seeed_Studio_XIAO_nRF52840" H 4150 3800 50  0001 C CNN
+F 3 "" H 4150 3800 50  0001 C CNN
+	1    4150 2900
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR?
+U 1 1 64683CD1
+P 5100 2250
+F 0 "#PWR?" H 5100 2100 50  0001 C CNN
+F 1 "+5V" H 5115 2423 50  0000 C CNN
+F 2 "" H 5100 2250 50  0001 C CNN
+F 3 "" H 5100 2250 50  0001 C CNN
+	1    5100 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 646846AF
+P 2600 2650
+F 0 "D?" V 2639 2533 50  0000 R CNN
+F 1 "LED" V 2548 2533 50  0000 R CNN
+F 2 "" H 2600 2650 50  0001 C CNN
+F 3 "~" H 2600 2650 50  0001 C CNN
+	1    2600 2650
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x04 J?
+U 1 1 64685F44
+P 6250 2550
+F 0 "J?" H 6330 2542 50  0000 L CNN
+F 1 "Conn_01x04" H 6330 2451 50  0000 L CNN
+F 2 "" H 6250 2550 50  0001 C CNN
+F 3 "~" H 6250 2550 50  0001 C CNN
+	1    6250 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 64686BC0
+P 5350 3350
+F 0 "#PWR?" H 5350 3100 50  0001 C CNN
+F 1 "GND" H 5355 3177 50  0000 C CNN
+F 2 "" H 5350 3350 50  0001 C CNN
+F 3 "" H 5350 3350 50  0001 C CNN
+	1    5350 3350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4950 2250 5100 2250
+Wire Wire Line
+	3350 2250 2600 2250
+Wire Wire Line
+	2600 2250 2600 2500
+Wire Wire Line
+	2600 2800 2600 3350
+Wire Wire Line
+	2600 3350 5350 3350
+Wire Wire Line
+	4950 2450 6050 2450
+Wire Wire Line
+	4950 2350 5350 2350
+Wire Wire Line
+	5350 2350 5350 2550
+Connection ~ 5350 3350
+Wire Wire Line
+	6050 2550 5350 2550
+Connection ~ 5350 2550
+Wire Wire Line
+	5350 2550 5350 3350
+Wire Wire Line
+	5950 2650 5950 3050
+Wire Wire Line
+	3250 3050 3250 2650
+Wire Wire Line
+	3250 2650 3350 2650
+Wire Wire Line
+	3350 2750 3150 2750
+Wire Wire Line
+	3150 2750 3150 3150
+Wire Wire Line
+	3150 3150 6050 3150
+Wire Wire Line
+	6050 3150 6050 2750
+Wire Wire Line
+	3250 3050 5950 3050
+Wire Wire Line
+	5950 2650 6050 2650
+NoConn ~ 3350 2350
+NoConn ~ 3350 2450
+NoConn ~ 3350 2550
+NoConn ~ 3350 2850
+NoConn ~ 4950 2850
+NoConn ~ 4950 2750
+NoConn ~ 4950 2650
+NoConn ~ 4950 2550
+$EndSCHEMATC
