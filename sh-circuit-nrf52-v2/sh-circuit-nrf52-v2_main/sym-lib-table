@@ -1,5 +1,5 @@
 (sym_lib_table
   (lib (name Seeed_Studio_XIAO_nRF52840)(type Legacy)(uri ${KIPRJMOD}/../../lib/Seeed_Studio_XIAO_nRF52840/Seeed_Studio_XIAO_nRF52840.lib)(options "")(descr ""))
   (lib (name AE-L3GD20H)(type Legacy)(uri ${KIPRJMOD}/../../lib/AE-L3GD20H/AE-L3GD20H.lib)(options "")(descr ""))
-  (lib (name Molex_505110-x)(type Legacy)(uri ${KIPRJMOD}/../../lib/Molex_505110-x/505110-x.lib)(options "")(descr ""))
+  (lib (name Molex_505110-x)(type Legacy)(uri ${KIPRJMOD}/../../lib/Molex_505110-x/Molex_505110-x.lib)(options "")(descr ""))
 )
