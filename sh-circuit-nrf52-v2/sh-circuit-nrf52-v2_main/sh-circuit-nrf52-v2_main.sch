@@ -14,17 +14,6 @@ Comment3 ""
 Comment4 ""
 $EndDescr
 $Comp
-L Seeed_Studio_XIAO_nRF52840:Seeed_Studio_XIAO_nRF52840 U1
-U 1 1 64682F38
-P 4150 2900
-F 0 "U1" H 4150 3815 50  0000 C CNN
-F 1 "Seeed_Studio_XIAO_nRF52840" H 4150 3724 50  0000 C CNN
-F 2 "Seeed_Studio_XIAO_nRF52840:Seeed_Studio_XIAO_nRF52840" H 4150 3800 50  0001 C CNN
-F 3 "" H 4150 3800 50  0001 C CNN
-	1    4150 2900
-	1    0    0    -1  
-$EndComp
-$Comp
 L Connector_Generic:Conn_01x04 J2
 U 1 1 64685F44
 P 6250 2550
@@ -40,7 +29,7 @@ Wire Wire Line
 Wire Wire Line
 	4950 2450 6050 2450
 Wire Wire Line
-	4950 2350 5350 2350
+	4950 2350 5200 2350
 Wire Wire Line
 	5350 2350 5350 2550
 Wire Wire Line
@@ -56,19 +45,12 @@ Wire Wire Line
 Wire Wire Line
 	3150 2750 3150 3150
 Wire Wire Line
-	3150 3150 6050 3150
-Wire Wire Line
 	6050 3150 6050 2750
-Wire Wire Line
-	3250 3050 5950 3050
 Wire Wire Line
 	5950 2650 6050 2650
 NoConn ~ 3350 2350
 NoConn ~ 3350 2450
 NoConn ~ 3350 2550
-NoConn ~ 3350 2850
-NoConn ~ 4950 2850
-NoConn ~ 4950 2750
 NoConn ~ 4950 2650
 NoConn ~ 4950 2550
 $Comp
@@ -122,4 +104,51 @@ Wire Wire Line
 Wire Wire Line
 	5550 1350 5250 1350
 Connection ~ 5250 1350
+$Comp
+L Connector_Generic:Conn_01x04 J3
+U 1 1 6469ED9A
+P 5500 3500
+F 0 "J3" H 5580 3492 50  0000 L CNN
+F 1 "Conn_01x04" H 5580 3401 50  0000 L CNN
+F 2 "Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical" H 5500 3500 50  0001 C CNN
+F 3 "~" H 5500 3500 50  0001 C CNN
+	1    5500 3500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3350 2850 3350 3400
+Wire Wire Line
+	3350 3400 5300 3400
+Wire Wire Line
+	4950 2850 4950 3500
+Wire Wire Line
+	4950 3500 5300 3500
+Wire Wire Line
+	3250 3050 5950 3050
+Wire Wire Line
+	3150 3150 6050 3150
+$Comp
+L Seeed_Studio_XIAO_nRF52840:Seeed_Studio_XIAO_nRF52840 U1
+U 1 1 64682F38
+P 4150 2900
+F 0 "U1" H 4150 3815 50  0000 C CNN
+F 1 "Seeed_Studio_XIAO_nRF52840" H 4150 3724 50  0000 C CNN
+F 2 "Seeed_Studio_XIAO_nRF52840:Seeed_Studio_XIAO_nRF52840" H 4150 3800 50  0001 C CNN
+F 3 "" H 4150 3800 50  0001 C CNN
+	1    4150 2900
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4950 2750 5050 2750
+Wire Wire Line
+	5050 2750 5050 3600
+Wire Wire Line
+	5050 3600 5300 3600
+Wire Wire Line
+	5200 2350 5200 3700
+Wire Wire Line
+	5200 3700 5300 3700
+Connection ~ 5200 2350
+Wire Wire Line
+	5200 2350 5350 2350
 $EndSCHEMATC
