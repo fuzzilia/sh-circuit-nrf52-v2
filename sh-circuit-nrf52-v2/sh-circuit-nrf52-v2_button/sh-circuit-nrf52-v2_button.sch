@@ -301,4 +301,8 @@ Wire Wire Line
 NoConn ~ 4250 3800
 NoConn ~ 4250 3900
 NoConn ~ 4250 4000
+Text Notes 900  2950 0    50   ~ 0
+test
+Text Notes 850  4150 0    50   ~ 0
+main
 $EndSCHEMATC
