@@ -151,4 +151,8 @@ Wire Wire Line
 Connection ~ 5200 2350
 Wire Wire Line
 	5200 2350 5350 2350
+Text Notes 6150 2350 0    50   ~ 0
+trigger
+Text Notes 5400 3300 0    50   ~ 0
+button
 $EndSCHEMATC
