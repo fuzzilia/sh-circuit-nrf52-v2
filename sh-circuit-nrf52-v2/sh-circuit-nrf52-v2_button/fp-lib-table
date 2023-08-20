@@ -2,4 +2,5 @@
   (lib (name RP2040)(type KiCad)(uri ${KIPRJMOD}/../../lib/RP2040/RP2040.pretty)(options "")(descr ""))
   (lib (name MOLEX_505110-x)(type KiCad)(uri ${KIPRJMOD}/../../lib/Molex_505110-x/MOLEX_505110-x.pretty)(options "")(descr ""))
   (lib (name SKRGAQD010)(type KiCad)(uri ${KIPRJMOD}/../../lib/SKRGAQD010/SKRGAQD010.pretty)(options "")(descr ""))
+  (lib (name CH32V003)(type KiCad)(uri ${KIPRJMOD}/../../lib/ch32v003xxx/CH32V003.pretty)(options "")(descr ""))
 )
