@@ -1,14 +1,14 @@
 <h1 align="center">program</h1>
 
 <div align="center">
-    <strong>The program for RP2040</strong>
+    <strong>The program for CH32V003F4P6</strong>
 </div>
 
 <br/>
 
 <div align="center">
     <sub>
-        sh-circuitで使用しているRP2040用のプログラム
+        sh-circuit-nrf52-v2で使用しているCH32V003F4P6用のプログラム
     </sub>
 </div>
 
@@ -22,30 +22,16 @@
 - [LICENSE](#license)
 
 ## Requirements
-### packages
-```
-$ sudo apt install git cmake gcc-arm-none-eabi gcc g++ libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib build-essential ninja-build
-```
+https://github.com/cnlohr/ch32v003fun/wiki/Installation
 
 ## How to Build
 ### Release
 ```
-$ mkdir build
-$ cd build
-$ cmake -G Ninja ..
-$ ninja
-```
-
-### Debug
-```
-$ mkdir build
-$ cd build
-$ cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug ..
-$ ninja
+$ sudo make all
 ```
 
 ## Features
-- RP2040
+- CH32V003F4P6
 
 ## Author
 [LiuToki](https://github.com/LiuToki)
