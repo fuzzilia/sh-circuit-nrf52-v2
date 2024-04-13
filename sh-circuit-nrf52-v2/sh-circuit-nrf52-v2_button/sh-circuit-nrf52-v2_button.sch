@@ -33,7 +33,7 @@ U 1 1 6468E785
 P 950 3900
 F 0 "J2" H 868 3475 50  0000 C CNN
 F 1 "Conn_01x04" H 868 3566 50  0000 C CNN
-F 2 "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Vertical" H 950 3900 50  0001 C CNN
+F 2 "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical" H 950 3900 50  0001 C CNN
 F 3 "~" H 950 3900 50  0001 C CNN
 	1    950  3900
 	-1   0    0    1   
@@ -72,19 +72,11 @@ F 3 "~" H 7950 2800 50  0001 C CNN
 	1    0    0    -1  
 $EndComp
 Wire Wire Line
-	4650 2100 4650 1500
-Wire Wire Line
-	4650 1500 1300 1500
-Wire Wire Line
 	1300 4000 1150 4000
-Wire Wire Line
-	1300 1500 1300 3600
 Wire Wire Line
 	1150 3900 2000 3900
 Wire Wire Line
 	7000 2100 7000 4000
-Wire Wire Line
-	4650 2100 7000 2100
 Wire Wire Line
 	1150 2700 2000 2700
 $Comp
@@ -240,10 +232,6 @@ Wire Wire Line
 Wire Wire Line
 	6350 3000 6250 3000
 Wire Wire Line
-	2500 3100 2200 3100
-Wire Wire Line
-	2200 3100 2200 5000
-Wire Wire Line
 	2500 3500 2100 3500
 Wire Wire Line
 	2100 3500 2100 5300
@@ -318,10 +306,18 @@ Wire Wire Line
 Connection ~ 8500 3500
 Wire Wire Line
 	8500 3500 8500 3200
-NoConn ~ 2500 2800
+NoConn ~ 2500 3100
 NoConn ~ 2500 2900
 NoConn ~ 2500 3000
 NoConn ~ 6250 3100
 NoConn ~ 6250 2900
 NoConn ~ 6250 2800
+Wire Wire Line
+	2200 2800 2500 2800
+Wire Wire Line
+	2200 2800 2200 5000
+Wire Wire Line
+	1300 2100 7000 2100
+Wire Wire Line
+	1300 2100 1300 3600
 $EndSCHEMATC
