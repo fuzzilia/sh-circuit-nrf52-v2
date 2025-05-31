@@ -202,8 +202,6 @@ Wire Wire Line
 Wire Wire Line
 	5900 1000 5900 1700
 Wire Wire Line
-	5900 1700 3250 1700
-Wire Wire Line
 	3250 1700 3250 2250
 Wire Wire Line
 	3250 2250 3350 2250
@@ -216,4 +214,38 @@ Wire Wire Line
 	6250 1000 6600 1000
 Wire Wire Line
 	5600 2450 6050 2450
+$Comp
+L Device:R R1
+U 1 1 683AC4A0
+P 5350 1700
+F 0 "R1" V 5143 1700 50  0000 C CNN
+F 1 "1MΩ" V 5234 1700 50  0000 C CNN
+F 2 "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal" V 5280 1700 50  0001 C CNN
+F 3 "~" H 5350 1700 50  0001 C CNN
+	1    5350 1700
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C1
+U 1 1 683ACCE3
+P 5000 1850
+F 0 "C1" H 5115 1896 50  0000 L CNN
+F 1 "1μF" H 5115 1805 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder" H 5038 1700 50  0001 C CNN
+F 3 "~" H 5000 1850 50  0001 C CNN
+	1    5000 1850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5900 1700 5500 1700
+Wire Wire Line
+	5200 1700 5000 1700
+Wire Wire Line
+	5000 1700 3250 1700
+Connection ~ 5000 1700
+Wire Wire Line
+	5000 2000 5350 2000
+Connection ~ 5350 2000
+Text Notes 3250 1650 0    50   ~ 0
+power measurement
 $EndSCHEMATC
