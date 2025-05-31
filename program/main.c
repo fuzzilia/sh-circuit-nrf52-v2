@@ -7,7 +7,7 @@
 
 volatile uint8_t i2c_registers[12] = {0x00};
 
-#define GPIOv_from_PORT_PIN_SW1 GPIOv_from_PORT_PIN(GPIO_port_D, 7)
+#define GPIOv_from_PORT_PIN_SW1 GPIOv_from_PORT_PIN(GPIO_port_D, 4)
 #define GPIOv_from_PORT_PIN_SW2 GPIOv_from_PORT_PIN(GPIO_port_D, 0)
 #define GPIOv_from_PORT_PIN_SW3 GPIOv_from_PORT_PIN(GPIO_port_C, 0)
 #define GPIOv_from_PORT_PIN_SW4 GPIOv_from_PORT_PIN(GPIO_port_C, 3)
