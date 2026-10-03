@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "sh-circuit-nrf52-v2_trigger-cache") (type "Legacy") (uri "E:/Projects/sh-circuit-nrf52-v2/sh-circuit-nrf52-v2/sh-circuit-nrf52-v2_trigger/sh-circuit-nrf52-v2_trigger-cache.lib") (options "") (descr "レガシー プロジェクト キャッシュ ライブラリ"))
+)
