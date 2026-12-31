@@ -2978,7 +2978,7 @@
 		)
 	)
 	(gr_text "IN"
-		(at 108.4 37.4 0)
+		(at 108.387974 43.530208 0)
 		(layer "F.SilkS")
 		(uuid "0fa8aaa0-d883-4cd9-b17d-b44d0af797c8")
 		(effects
@@ -2989,7 +2989,7 @@
 		)
 	)
 	(gr_text "GND"
-		(at 111 37.4 0)
+		(at 110.987974 43.530208 0)
 		(layer "F.SilkS")
 		(uuid "a6446672-9c5f-488f-b6f0-dbafa6a5a97b")
 		(effects
@@ -3011,7 +3011,7 @@
 		)
 	)
 	(gr_text "OUT"
-		(at 113.7 37.4 0)
+		(at 113.687974 43.530208 0)
 		(layer "F.SilkS")
 		(uuid "e924c99c-4764-44b2-8ffa-d239c4d46cce")
 		(effects
